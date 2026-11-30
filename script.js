@@ -45,8 +45,9 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       console.log("Given treat");
     }
     // When Larry gets a treat, show that he is happy.
-    $('.treat-button').click(function(){
-    $('.pet-message').text("Larry is happy!");
+   (function(){
+    $('.pet-message')
+    .text("Larry is happy!");
     });
     
     function clickedExerciseButton() {
