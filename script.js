@@ -46,7 +46,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
     }
     // When Larry gets a treat, show that he is happy.
     $('.treat-button').click(function(){
-      checkAndUpdatePetInfoInHtml("Larry is happy!");
+    $('.pet-message').text("Larry is happy!");
     });
     
     function clickedExerciseButton() {
