@@ -33,7 +33,8 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Increase pet weight
       pet_info.happiness += 2;
       pet_info.weight+= 1;
-      checkAndUpdatePetInfoInHtml("Mochi is happier after the treat!");
+      checkAndUpdatePetInfoInHtml("Larry is happier after the treat!");
+
       //showPetMessage("That treat was delicious!");
     }
     
