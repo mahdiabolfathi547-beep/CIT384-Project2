@@ -90,7 +90,7 @@
     margin-top:20px;
   }
 
-  .button-row{
+  .dashboard.button-row{
     display: flex;
     flex-wrap: nowrap;
     gap: 4px;
@@ -101,7 +101,7 @@
     margin: 10px 0;
   }
 
-  .button-row button {
+ .dashboard .button-row button {
     flex: 0 0 auto;
     width: auto;
     margin:0;
@@ -113,6 +113,7 @@
     cursor: pointer;
   }
   
+
   .care-tips {
     display: none;
   }
