@@ -91,7 +91,7 @@
   }
 
   .button-row{
-    dsplay: flex;
+    display: flex;
     flex-wrap: nowrap;
     gap: 4px;
   }
