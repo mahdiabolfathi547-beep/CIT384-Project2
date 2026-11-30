@@ -43,7 +43,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Decrease pet weight
       pet_info.happiness += 2;
       pet_info.weight -= 1;
-      checkAndUpdatePetInfoInHtml("So much fun! Mochi wants to play again");
+      checkAndUpdatePetInfoInHtml("So much fun! Larry wants to play again");
       //showPetMessage("I had fun playing with you!");
     }
 
@@ -56,7 +56,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       // Decrease pet weight
       pet_info.happiness -= 2;
       pet_info.weight -= 1;
-      checkAndUpdatePetInfoInHtml("Mochi feels stronger after exercise!");
+      checkAndUpdatePetInfoInHtml("Larry feels stronger after exercise!");
       showPetMessage("I got some good excercise!");
       console.log("Go to sleep");
     }
