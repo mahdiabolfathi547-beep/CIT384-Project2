@@ -23,6 +23,11 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       $(".care-tips").slideToggle(300);
     });
 })
+  // When Larry gets a treat, show that he is happy.
+    $('.treat-button').click(function(){
+    $('.pet-message').text("Larry is happy!");
+    });
+
     function clickedTreatButton() { console.log ("Hello");
       // Increase pet happiness
       // Increase pet weight
@@ -44,10 +49,6 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
     function message(){
       console.log("Given treat");
     }
-     // When Larry gets a treat, show that he is happy.
-    $('.treat-button').click(function(){
-    $('.pet-message').text("Larry is happy!");
-    });
     
     function clickedExerciseButton() {
       // Decrease pet happiness
